@@ -1,0 +1,14 @@
+{
+  "Logistic Regression": {
+    "personal_status": "'personal_status' (rank 9) ranks higher than 'age' (rank 13) \u2014 model may use proxy variable to make decisions correlated with sensitive attribute",
+    "age": "No proxy concern: 'personal_status' (rank 9) ranks above 'age' (rank 13)"
+  },
+  "XGBoost": {
+    "personal_status": "'personal_status' (rank 9) ranks higher than 'age' (rank 13) \u2014 model may use proxy variable to make decisions correlated with sensitive attribute",
+    "age": "No proxy concern: 'personal_status' (rank 9) ranks above 'age' (rank 13)"
+  },
+  "Neural Network": {
+    "personal_status": "'personal_status' (rank 9) ranks higher than 'age' (rank 18) \u2014 model may use proxy variable to make decisions correlated with sensitive attribute",
+    "age": "No proxy concern: 'personal_status' (rank 9) ranks above 'age' (rank 18)"
+  }
+}

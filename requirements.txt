@@ -1,0 +1,17 @@
+scikit-learn
+xgboost
+shap
+fairlearn
+pandas
+numpy
+matplotlib
+seaborn
+imbalanced-learn
+scipy
+loguru
+rich
+jupyter
+ucimlrepo
+faiss-cpu
+sentence-transformers
+requests
